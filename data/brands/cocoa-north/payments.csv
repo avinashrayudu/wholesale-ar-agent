@@ -1,0 +1,9 @@
+pay_id,store,pay_date,amount,applied_to
+P-01,Bay Ridge Pantry,2026-09-30,186.0,INV-1001
+P-02,Fulton Fresh Market,2026-10-01,348.0,INV-1003
+P-03,Greenpoint Co-op,2026-10-04,264.6,INV-1005
+P-04,Greenpoint Co-op,2026-10-06,264.6,INV-1005
+P-05,Elm Street Grocery,2026-10-12,222.75,INV-1007
+P-06,Astoria Corner Shop,2026-10-10,405.0,INV-1013
+P-07,Harlem Gift Box,2026-10-15,540.0,INV-1017
+P-08,Park Slope Provisions,2026-10-13,317.0,INV-1015

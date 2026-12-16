@@ -1,0 +1,21 @@
+inv_id,store,inv_date,amount
+INV-1001,Bay Ridge Pantry,2026-09-02,186.0
+INV-1002,Bay Ridge Pantry,2026-09-16,212.4
+INV-1003,Fulton Fresh Market,2026-09-03,348.0
+INV-1004,Fulton Fresh Market,2026-09-24,174.0
+INV-1005,Greenpoint Co-op,2026-09-05,264.6
+INV-1006,Greenpoint Co-op,2026-09-26,132.3
+INV-1007,Elm Street Grocery,2026-09-08,148.5
+INV-1008,Elm Street Grocery,2026-09-29,297.0
+INV-1009,Elm Street Grocery,2026-09-15,222.75
+INV-1010,Elm St Market,2026-09-10,148.5
+INV-1011,Carroll Gardens Deli,2026-09-11,96.0
+INV-1012,Carroll Gardens Deli,2026-10-02,192.0
+INV-1013,Astoria Corner Shop,2026-09-12,405.0
+INV-1014,Astoria Corner Shop,2026-10-03,135.0
+INV-1015,Park Slope Provisions,2026-09-14,318.0
+INV-1016,Park Slope Provisions,2026-10-05,159.0
+INV-1017,Harlem Gift Box,2026-09-17,540.0
+INV-1018,Harlem Gift Box,2026-10-08,270.0
+INV-1019,Sunnyside Goods,2026-09-18,120.0
+INV-1020,Sunnyside Goods,2026-10-09,240.0

@@ -6,7 +6,7 @@ demo:
 	python -m arkit.validate runs/2026-12-16_cocoa-north/brief.md outputs/cocoa-north/facts.json
 test:
 	python -m pytest -q
-eval: data
+eval:
 	python evals/run_evals.py
 agent:
 	python -m agent.run_api data/brands/cocoa-north --as-of 2026-12-16

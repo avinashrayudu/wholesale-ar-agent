@@ -1,7 +1,3 @@
 __pycache__/
 .pytest_cache/
 *.pyc
-outputs/
-data/brands/maple-row-snacks/
-evals/truth/maple-row-snacks.csv
-evals/results.json
